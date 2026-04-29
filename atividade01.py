@@ -2,6 +2,7 @@ def calcdobro(x):
     r = x * 2
     return r
 
+
 def calcquadrado(x):
     r = x**2
     return r
